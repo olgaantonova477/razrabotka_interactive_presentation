@@ -3,8 +3,8 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"index_atlas_1", frames: [[473,515,282,5],[739,252,277,76],[553,396,162,48],[553,446,167,5],[0,324,341,52],[343,342,341,52],[0,378,341,52],[553,458,236,55],[757,515,257,4],[486,251,251,89],[343,396,208,75],[486,162,263,87],[0,432,275,52],[751,162,258,88],[791,458,195,52],[739,330,126,126],[0,0,160,160],[0,486,94,94],[162,0,160,160],[324,0,160,160],[486,0,160,160],[648,0,160,160],[867,330,96,96],[810,0,160,160],[277,473,96,96],[0,162,160,160],[162,162,160,160],[324,162,160,160],[375,473,96,96]]},
-		{name:"index_atlas_2", frames: [[0,0,973,1413],[0,1415,1118,176],[1120,1425,361,264],[0,1593,1118,176],[1120,1691,361,264],[0,1771,1118,176],[1483,1430,361,264],[1846,1430,160,160],[1483,1696,240,240],[1846,1592,160,160],[1725,1754,160,160],[1120,1026,447,397],[975,0,1024,1024],[1569,1026,353,402]]}
+		{name:"index_atlas_1", frames: [[194,334,282,5],[0,131,162,48],[259,341,167,5],[0,0,341,52],[0,182,236,55],[0,341,257,4],[0,54,208,75],[210,128,275,52],[238,182,195,52],[343,0,126,126],[98,239,94,94],[238,236,96,96],[336,236,96,96],[0,239,96,96]]},
+		{name:"index_atlas_2", frames: [[0,0,973,1413],[253,1949,277,76],[532,1949,341,52],[0,1415,1118,176],[1120,1425,361,264],[875,1949,341,52],[0,1593,1118,176],[1483,1425,361,264],[0,1771,1118,176],[1569,1026,361,264],[1362,1691,160,160],[1120,1691,240,240],[0,1949,251,89],[1569,1292,263,87],[1686,1940,258,88],[1524,1691,160,160],[1686,1691,160,160],[1120,1026,447,397],[975,0,1024,1024],[1846,1292,160,160],[1846,1454,160,160],[1848,1616,160,160],[1848,1778,160,160],[1362,1853,160,160],[1524,1853,160,160]]}
 ];
 
 
@@ -43,7 +43,7 @@ lib.ssMetadata = [
 
 
 (lib.CachedBmp_14 = function() {
-	this.initialize(ss["index_atlas_1"]);
+	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
@@ -51,41 +51,41 @@ lib.ssMetadata = [
 
 (lib.CachedBmp_13 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(2);
+	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_12 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(3);
+	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_11 = function() {
-	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(4);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.CachedBmp_10 = function() {
-	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(1);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.CachedBmp_9 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
+(lib.CachedBmp_10 = function() {
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(3);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.CachedBmp_9 = function() {
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(4);
+}).prototype = p = new cjs.Sprite();
+
+
+
 (lib.CachedBmp_8 = function() {
-	this.initialize(ss["index_atlas_1"]);
+	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
@@ -93,154 +93,147 @@ lib.ssMetadata = [
 
 (lib.CachedBmp_7 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(3);
+	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_6 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(4);
+	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_5 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(6);
+	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_4 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(5);
+	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_3 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(6);
+	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_2 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(7);
+	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_1 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(8);
+	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.бизнес = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(7);
+	this.gotoAndStop(10);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib._2728 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(8);
+	this.gotoAndStop(11);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Bitmap1 = function() {
-	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(9);
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(12);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Bitmap4 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(10);
+	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Bitmap4_1 = function() {
-	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(11);
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(13);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Bitmap5 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(12);
+	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Bitmap5_1 = function() {
-	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(13);
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(14);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Bitmap6 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(14);
+	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.color11 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(9);
+	this.gotoAndStop(15);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.color2 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(15);
+	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.color3 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(10);
+	this.gotoAndStop(16);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Koron = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(11);
+	this.gotoAndStop(17);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.nazad3 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(12);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.paal = function() {
-	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(13);
+	this.gotoAndStop(18);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.premium = function() {
-	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(16);
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(19);
 }).prototype = p = new cjs.Sprite();
 
 
@@ -265,84 +258,63 @@ p.nominalBounds = new cjs.Rectangle(0,0,1637,2310);
 
 (lib.s_1 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(17);
+	this.gotoAndStop(10);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.s_19 = function() {
-	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(18);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.s_20 = function() {
-	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(19);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.s_24 = function() {
-	this.initialize(ss["index_atlas_1"]);
+	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(20);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.s_25 = function() {
-	this.initialize(ss["index_atlas_1"]);
+(lib.s_20 = function() {
+	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(21);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.s_24 = function() {
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(22);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.s_31 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(22);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.s_37 = function() {
-	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(23);
+	this.gotoAndStop(11);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.s_4 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(24);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.s_5 = function() {
-	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(25);
+	this.gotoAndStop(12);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.s_9 = function() {
-	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(26);
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(23);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.standart = function() {
-	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(27);
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(24);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.zv = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(28);
+	this.gotoAndStop(13);
 }).prototype = p = new cjs.Sprite();
 // helper functions:
 
@@ -651,7 +623,7 @@ if (reversed == null) { reversed = false; }
 	this.instance_1.setTransform(32,23.95);
 
 	this.shape = new cjs.Shape();
-	this.shape.graphics.f().s("#FF9900").ss(4,2,1).p("AzpoCMAnSAAAQCJAABhBhQBhBhAACJIAAFvQAACJhhBhQhhBhiJAAMgnSAAAQiJAAhghhQhhhhAAiJIAAlvQAAiJBhhhQBghhCJAAg");
+	this.shape.graphics.f().s("#FFCC33").ss(4,2,1).p("AzpoCMAnSAAAQCJAABhBhQBhBhAACJIAAFvQAACJhhBhQhhBhiJAAMgnSAAAQiJAAhghhQhhhhAAiJIAAlvQAAiJBhhhQBghhCJAAg");
 	this.shape.setTransform(149.3454,53.475,0.9279,1);
 
 	this.shape_1 = new cjs.Shape();
@@ -685,7 +657,7 @@ if (reversed == null) { reversed = false; }
 	this.instance_1.setTransform(10.85,26.95,0.9116,1);
 
 	this.shape = new cjs.Shape();
-	this.shape.graphics.f().s("#FF9900").ss(4,2,1).p("AzpoCMAnSAAAQCJAABhBhQBhBhAACJIAAFvQAACJhhBhQhhBhiJAAMgnSAAAQiJAAhghhQhhhhAAiJIAAlvQAAiJBhhhQBghhCJAAg");
+	this.shape.graphics.f().s("#FFCC33").ss(4,2,1).p("AzpoCMAnSAAAQCJAABhBhQBhBhAACJIAAFvQAACJhhBhQhhBhiJAAMgnSAAAQiJAAhghhQhhhhAAiJIAAlvQAAiJBhhhQBghhCJAAg");
 	this.shape.setTransform(149.3454,53.475,0.9279,1);
 
 	this.shape_1 = new cjs.Shape();
@@ -984,7 +956,7 @@ if (reversed == null) { reversed = false; }
 	this.instance.setTransform(30.5,24.95);
 
 	this.shape = new cjs.Shape();
-	this.shape.graphics.f().s("#FF9900").ss(4,2,1).p("AzpoCMAnSAAAQCJAABhBhQBhBhAACJIAAFvQAACJhhBhQhhBhiJAAMgnSAAAQiJAAhghhQhhhhAAiJIAAlvQAAiJBhhhQBghhCJAAg");
+	this.shape.graphics.f().s("#FFCC33").ss(4,2,1).p("AzpoCMAnSAAAQCJAABhBhQBhBhAACJIAAFvQAACJhhBhQhhBhiJAAMgnSAAAQiJAAhghhQhhhhAAiJIAAlvQAAiJBhhhQBghhCJAAg");
 	this.shape.setTransform(149.3454,53.475,0.9279,1);
 
 	this.shape_1 = new cjs.Shape();
@@ -2747,43 +2719,31 @@ if (reversed == null) { reversed = false; }
 	this.instance_4 = new lib.s_1();
 	this.instance_4.setTransform(193,718,0.5679,0.5745);
 
-	this.instance_5 = new lib.paal();
-	this.instance_5.setTransform(365,1106,0.1566,0.152);
+	this.instance_5 = new lib.s_20();
+	this.instance_5.setTransform(812,1488,0.4073,0.4319);
 
-	this.instance_6 = new lib.s_37();
-	this.instance_6.setTransform(899,1110,0.2892,0.2975);
+	this.instance_6 = new lib.s_1();
+	this.instance_6.setTransform(52,664,0.5679,0.5745);
 
-	this.instance_7 = new lib.s_5();
-	this.instance_7.setTransform(232,1326,0.3669,0.3919);
+	this.instance_7 = new lib.s_19();
+	this.instance_7.setTransform(877,1478,0.5405,0.5811);
 
-	this.instance_8 = new lib.s_20();
-	this.instance_8.setTransform(812,1488,0.4073,0.4319);
+	this.instance_8 = new lib.s_24();
+	this.instance_8.setTransform(751,1500,0.3804,0.3586);
 
-	this.instance_9 = new lib.s_1();
-	this.instance_9.setTransform(52,664,0.5679,0.5745);
+	this.instance_9 = new lib.s_9();
+	this.instance_9.setTransform(503,489,0.372,0.4218);
 
-	this.instance_10 = new lib.s_25();
-	this.instance_10.setTransform(839.8,973,0.5801,0.5646,0,0,180);
+	this.instance_10 = new lib.s_31();
+	this.instance_10.setTransform(160,145,0.587,0.5652);
 
-	this.instance_11 = new lib.s_19();
-	this.instance_11.setTransform(877,1478,0.5405,0.5811);
-
-	this.instance_12 = new lib.s_24();
-	this.instance_12.setTransform(751,1500,0.3804,0.3586);
-
-	this.instance_13 = new lib.s_9();
-	this.instance_13.setTransform(503,489,0.372,0.4218);
-
-	this.instance_14 = new lib.s_31();
-	this.instance_14.setTransform(160,145,0.587,0.5652);
-
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_14},{t:this.instance_13},{t:this.instance_12},{t:this.instance_11},{t:this.instance_10},{t:this.instance_9},{t:this.instance_8},{t:this.instance_7},{t:this.instance_6},{t:this.instance_5},{t:this.instance_4},{t:this.instance_3},{t:this.instance_2},{t:this.instance_1},{t:this.instance}]}).wait(1));
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_10},{t:this.instance_9},{t:this.instance_8},{t:this.instance_7},{t:this.instance_6},{t:this.instance_5},{t:this.instance_4},{t:this.instance_3},{t:this.instance_2},{t:this.instance_1},{t:this.instance}]}).wait(1));
 
 	// Text
-	this.instance_15 = new lib.CachedBmp_16();
-	this.instance_15.setTransform(51.9,137.95);
+	this.instance_11 = new lib.CachedBmp_16();
+	this.instance_11.setTransform(51.9,137.95);
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_15).wait(1));
+	this.timeline.addTween(cjs.Tween.get(this.instance_11).wait(1));
 
 	// fon
 	this.shape_4 = new cjs.Shape();
