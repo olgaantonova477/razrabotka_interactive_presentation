@@ -255,19 +255,19 @@ lib.ssMetadata = [
 (lib.PRICE2 = function() {
 	this.initialize(img.PRICE2);
 }).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1637,2310);
+p.nominalBounds = new cjs.Rectangle(0,0,4961,7000);
 
 
 (lib.PRICE3 = function() {
 	this.initialize(img.PRICE3);
 }).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1637,2310);
+p.nominalBounds = new cjs.Rectangle(0,0,4961,7000);
 
 
 (lib.PRICE_1 = function() {
 	this.initialize(img.PRICE_1);
 }).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1637,2310);
+p.nominalBounds = new cjs.Rectangle(0,0,4961,7000);
 
 
 (lib.s_1 = function() {
@@ -395,7 +395,7 @@ if (reversed == null) { reversed = false; }
 
 	this._renderFirstFrame();
 
-}).prototype = getMCSymbolPrototype(lib.Symbol55, new cjs.Rectangle(-775,-1477,1637,2310), null);
+}).prototype = getMCSymbolPrototype(lib.Symbol55, new cjs.Rectangle(-775,-1477,4961,7000), null);
 
 
 (lib.Symbol11 = function(mode,startPosition,loop,reversed) {
@@ -756,7 +756,7 @@ if (reversed == null) { reversed = false; }
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(0,0,1062.9,1558.3);
+p.nominalBounds = new cjs.Rectangle(0,0,3221.2,4721.9);
 
 
 (lib.Price2 = function(mode,startPosition,loop,reversed) {
@@ -779,7 +779,7 @@ if (reversed == null) { reversed = false; }
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(0,0,1067.8,1562.5);
+p.nominalBounds = new cjs.Rectangle(0,0,3236,4734.8);
 
 
 (lib.Mute = function(mode,startPosition,loop,reversed) {
@@ -1394,7 +1394,7 @@ if (reversed == null) { reversed = false; }
 	// Price1
 	this.pr1_foto = new lib.Symbol55();
 	this.pr1_foto.name = "pr1_foto";
-	this.pr1_foto.setTransform(807.55,1536.15,0.6507,0.6815,0,0,0,458.9,403.6);
+	this.pr1_foto.setTransform(275.1,688.05,0.2135,0.2203,0,0,0,460,404.1);
 
 	this.timeline.addTween(cjs.Tween.get(this.pr1_foto).wait(12));
 
@@ -1495,7 +1495,7 @@ if (reversed == null) { reversed = false; }
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(4.7,117.4,1150.5,1756.3999999999999);
+p.nominalBounds = new cjs.Rectangle(11.5,117.4,1143.7,1756.3999999999999);
 
 
 (lib.page_3 = function(mode,startPosition,loop,reversed) {
@@ -1885,7 +1885,7 @@ if (reversed == null) { reversed = false; }
 	// Price3
 	this.pr3_foto = new lib.Price3();
 	this.pr3_foto.name = "pr3_foto";
-	this.pr3_foto.setTransform(544.5,1035.1,1,1,0,0,0,531.5,779.1);
+	this.pr3_foto.setTransform(187.8,514.6,0.3283,0.3296,0,0,0,531.9,779.1);
 
 	this.timeline.addTween(cjs.Tween.get(this.pr3_foto).wait(12));
 
@@ -2375,7 +2375,7 @@ if (reversed == null) { reversed = false; }
 	// Price2
 	this.pr2_foto = new lib.Price2();
 	this.pr2_foto.name = "pr2_foto";
-	this.pr2_foto.setTransform(537.9,1036.2,1,1,0,0,0,533.9,781.2);
+	this.pr2_foto.setTransform(182.2,516.3,0.3292,0.3292,0,0,0,534.1,781.3);
 
 	this.timeline.addTween(cjs.Tween.get(this.pr2_foto).wait(12));
 
@@ -2475,7 +2475,7 @@ if (reversed == null) { reversed = false; }
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(4,117.4,1152.6,1756.3999999999999);
+p.nominalBounds = new cjs.Rectangle(6.4,117.4,1150.1999999999998,1756.3999999999999);
 
 
 (lib.start_fon = function(mode,startPosition,loop,reversed) {
@@ -3009,7 +3009,7 @@ if (reversed == null) { reversed = false; }
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(536.6,1054.6,646.4999999999999,851.6000000000001);
+p.nominalBounds = new cjs.Rectangle(539,1054.6,644.0999999999999,851.6000000000001);
 // library properties:
 lib.properties = {
 	id: 'F3E39131A32EBC4FA342DDF442C1D8E5',
