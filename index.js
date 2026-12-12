@@ -28,126 +28,126 @@ lib.ssMetadata = [
 
 
 
-(lib.CachedBmp_16 = function() {
+(lib.CachedBmp_18 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(0);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.CachedBmp_17 = function() {
+	this.initialize(ss["index_atlas_1"]);
+	this.gotoAndStop(0);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.CachedBmp_16 = function() {
+	this.initialize(ss["index_atlas_1"]);
+	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_15 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(0);
+	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_14 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(1);
+	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_13 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(2);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.CachedBmp_12 = function() {
-	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(3);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.CachedBmp_11 = function() {
-	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_10 = function() {
+(lib.CachedBmp_12 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_9 = function() {
+(lib.CachedBmp_11 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_8 = function() {
+(lib.CachedBmp_10 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_7 = function() {
+(lib.CachedBmp_9 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_6 = function() {
+(lib.CachedBmp_8 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_5 = function() {
+(lib.CachedBmp_7 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_4 = function() {
+(lib.CachedBmp_6 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_3 = function() {
+(lib.CachedBmp_5 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_2 = function() {
+(lib.CachedBmp_4 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1 = function() {
+(lib.CachedBmp_3 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_20 = function() {
+(lib.CachedBmp_2 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_19 = function() {
+(lib.CachedBmp_1 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
@@ -698,10 +698,10 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_15();
+	this.instance = new lib.CachedBmp_17();
 	this.instance.setTransform(-0.05,54.15,0.7555,0.7555);
 
-	this.instance_1 = new lib.CachedBmp_14();
+	this.instance_1 = new lib.CachedBmp_16();
 	this.instance_1.setTransform(10.65,0,0.7555,0.7555);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
@@ -723,10 +723,10 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_13();
+	this.instance = new lib.CachedBmp_15();
 	this.instance.setTransform(-4.45,0);
 
-	this.instance_1 = new lib.CachedBmp_12();
+	this.instance_1 = new lib.CachedBmp_14();
 	this.instance_1.setTransform(-2.5,44.7);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
@@ -824,10 +824,10 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_2();
+	this.instance = new lib.CachedBmp_4();
 	this.instance.setTransform(8.7,0);
 
-	this.instance_1 = new lib.CachedBmp_1();
+	this.instance_1 = new lib.CachedBmp_3();
 	this.instance_1.setTransform(-2,50.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
@@ -959,9 +959,9 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_20();
+	this.instance = new lib.CachedBmp_2();
 
-	this.instance_1 = new lib.CachedBmp_19();
+	this.instance_1 = new lib.CachedBmp_1();
 	this.instance_1.setTransform(42.5,72.7);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
@@ -1426,13 +1426,13 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(this.nazad).to({_off:true},1).wait(11));
 
 	// Text
-	this.instance = new lib.CachedBmp_11();
+	this.instance = new lib.CachedBmp_13();
 	this.instance.setTransform(58.35,1344.75,0.966,0.966);
 
-	this.instance_1 = new lib.CachedBmp_10();
+	this.instance_1 = new lib.CachedBmp_12();
 	this.instance_1.setTransform(75.1,1644.65,0.966,0.966);
 
-	this.instance_2 = new lib.CachedBmp_9();
+	this.instance_2 = new lib.CachedBmp_11();
 	this.instance_2.setTransform(60.35,1418.25,0.966,0.966);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_2},{t:this.instance_1},{t:this.instance}]}).to({state:[]},1).wait(11));
@@ -1916,13 +1916,13 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(this.nazad).to({_off:true},1).wait(11));
 
 	// Text
-	this.instance_1 = new lib.CachedBmp_8();
+	this.instance_1 = new lib.CachedBmp_10();
 	this.instance_1.setTransform(58.6,1344.75,0.966,0.966);
 
-	this.instance_2 = new lib.CachedBmp_7();
+	this.instance_2 = new lib.CachedBmp_9();
 	this.instance_2.setTransform(73.45,1644.65,0.966,0.966);
 
-	this.instance_3 = new lib.CachedBmp_6();
+	this.instance_3 = new lib.CachedBmp_8();
 	this.instance_3.setTransform(61.35,1419.2,0.966,0.966);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_3},{t:this.instance_2},{t:this.instance_1}]}).to({state:[]},1).wait(11));
@@ -2406,13 +2406,13 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(this.nazad).to({_off:true},1).wait(11));
 
 	// Text
-	this.instance_1 = new lib.CachedBmp_5();
+	this.instance_1 = new lib.CachedBmp_7();
 	this.instance_1.setTransform(58.25,1344.75,0.966,0.966);
 
-	this.instance_2 = new lib.CachedBmp_4();
+	this.instance_2 = new lib.CachedBmp_6();
 	this.instance_2.setTransform(76.55,1644.65,0.966,0.966);
 
-	this.instance_3 = new lib.CachedBmp_3();
+	this.instance_3 = new lib.CachedBmp_5();
 	this.instance_3.setTransform(61.35,1419.2,0.966,0.966);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_3},{t:this.instance_2},{t:this.instance_1}]}).to({state:[]},1).wait(11));
@@ -2609,7 +2609,6 @@ if (reversed == null) { reversed = false; }
 		setupPackageButton(this.myButton2, 2);
 		setupPackageButton(this.myButton3, 3);
 		
-		// ==========================================
 		// 4. КНОПКА AVTOR И ОКНО С ССЫЛКАМИ (TELEGRAM И MAX)
 		// ==========================================
 		function hideAvtorMenu() {
@@ -2656,11 +2655,16 @@ if (reversed == null) { reversed = false; }
 		        title.style.marginBottom = "42px";
 		        card.appendChild(title);
 		
-		        function createChannelLink(text, url, bgGradient) {
+		        var tgDomain = "Olgalight3d_show";
+		        var maxChannel = "channel_Olgalight3d_show";
+		
+		        function createChannelLink(text, url, bgGradient, isTelegram) {
 		            var a = document.createElement("a");
 		            a.href = url;
-		            a.target = "_blank";
-		            a.rel = "noopener noreferrer";
+		            if (!isTelegram) {
+		                a.target = "_blank";
+		                a.rel = "noopener noreferrer";
+		            }
 		            a.innerText = text;
 		            a.style.display = "block";
 		            a.style.width = "100%";
@@ -2673,19 +2677,31 @@ if (reversed == null) { reversed = false; }
 		            a.style.fontWeight = "bold";
 		            a.style.textDecoration = "none";
 		            a.style.boxSizing = "border-box";
+		
+		            if (isTelegram) {
+		                a.onclick = function(e) {
+		                    e.preventDefault();
+		                    window.location.href = "tg://resolve?domain=" + tgDomain;
+		                    setTimeout(function() {
+		                        window.location.href = url;
+		                    }, 600);
+		                };
+		            }
 		            return a;
 		        }
 		
 		        card.appendChild(createChannelLink(
 		            "Telegram: 3D Lighting & Timecode",
-		            "https://t.me/Olgalight3d_show",
-		            "linear-gradient(135deg, #2AABEE, #229ED9)"
+		            "https://t.me" + "/" + tgDomain,
+		            "linear-gradient(135deg, #2AABEE, #229ED9)",
+		            true
 		        ));
 		
 		        card.appendChild(createChannelLink(
 		            "MAX: 3D Свет & Таймкод",
-		            "https://max.ru/channel_Olgalight3d_show",
-		            "linear-gradient(135deg, #ff7a00, #ff4500)"
+		            "https://max.ru" + "/" + maxChannel,
+		            "linear-gradient(135deg, #ff7a00, #ff4500)",
+		            false
 		        ));
 		
 		        var closeBtn = document.createElement("div");
@@ -2732,6 +2748,8 @@ if (reversed == null) { reversed = false; }
 		        showAvtorMenu();
 		    });
 		}
+		
+		  
 		
 		// ==========================================
 		// 5. МЯГКОЕ ПОДПРЫГИВАНИЕ (УМЕНЬШЕННАЯ АМПЛИТУДА)
@@ -2907,7 +2925,7 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_10},{t:this.instance_9},{t:this.instance_8},{t:this.instance_7},{t:this.instance_6},{t:this.instance_5},{t:this.instance_4},{t:this.instance_3},{t:this.instance_2},{t:this.instance_1},{t:this.instance}]}).wait(1));
 
 	// Text
-	this.instance_11 = new lib.CachedBmp_16();
+	this.instance_11 = new lib.CachedBmp_18();
 	this.instance_11.setTransform(51.9,137.95);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance_11).wait(1));
