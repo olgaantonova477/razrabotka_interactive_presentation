@@ -3,7 +3,7 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"index_atlas_1", frames: [[336,185,282,5],[686,0,247,71],[681,73,167,91],[336,198,167,5],[0,0,341,52],[343,0,341,52],[0,54,341,52],[0,162,236,55],[336,192,257,4],[0,260,588,2],[471,54,208,75],[0,108,275,52],[471,131,195,52],[343,54,126,126],[766,171,94,94],[850,73,96,96],[238,162,96,96],[668,166,96,96]]},
+		{name:"index_atlas_1", frames: [[0,469,282,5],[0,162,247,71],[0,312,167,91],[0,459,167,5],[0,0,341,52],[0,54,341,52],[0,108,341,52],[249,162,236,55],[0,476,257,4],[0,482,420,2],[0,235,208,75],[0,405,275,52],[249,219,195,52],[343,0,126,126],[406,273,94,94],[210,273,96,96],[308,273,96,96],[277,371,96,96]]},
 		{name:"index_atlas_2", frames: [[0,0,973,1413],[0,1415,1118,176],[1120,1425,361,264],[0,1593,1118,176],[1569,1026,361,264],[0,1771,1118,176],[1120,1691,361,264],[0,1949,681,77],[1811,1292,160,160],[1569,1292,240,240],[1208,1957,251,89],[683,1949,263,87],[948,1957,258,88],[1811,1454,160,160],[1483,1534,160,160],[1120,1026,447,397],[975,0,1024,1024],[1483,1696,160,160],[1645,1534,160,160],[1645,1696,160,160],[1807,1616,160,160],[1483,1858,160,160],[1645,1858,160,160]]}
 ];
 
@@ -147,7 +147,7 @@ lib.ssMetadata = [
 
 
 
-(lib.CachedBmp_1 = function() {
+(lib.CachedBmp_19 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
@@ -960,15 +960,16 @@ if (reversed == null) { reversed = false; }
 
 	// Layer_1
 	this.instance = new lib.CachedBmp_2();
+	this.instance.setTransform(-4.7,0);
 
-	this.instance_1 = new lib.CachedBmp_1();
-	this.instance_1.setTransform(42.5,72.7);
+	this.instance_1 = new lib.CachedBmp_19();
+	this.instance_1.setTransform(126.6,72.7);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
 
 	this._renderFirstFrame();
 
-}).prototype = getMCSymbolPrototype(lib.Avtor, new cjs.Rectangle(0,0,681,77), null);
+}).prototype = getMCSymbolPrototype(lib.Avtor, new cjs.Rectangle(-4.7,0,681,77), null);
 
 
 (lib.Crystal_mini = function(mode,startPosition,loop,reversed) {
