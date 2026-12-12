@@ -3,8 +3,8 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"index_atlas_1", frames: [[194,334,282,5],[0,131,162,48],[259,341,167,5],[0,0,341,52],[0,182,236,55],[0,341,257,4],[0,54,208,75],[210,128,275,52],[238,182,195,52],[343,0,126,126],[98,239,94,94],[238,236,96,96],[336,236,96,96],[0,239,96,96]]},
-		{name:"index_atlas_2", frames: [[0,0,973,1413],[253,1949,277,76],[532,1949,341,52],[0,1415,1118,176],[1120,1425,361,264],[875,1949,341,52],[0,1593,1118,176],[1483,1425,361,264],[0,1771,1118,176],[1569,1026,361,264],[1362,1691,160,160],[1120,1691,240,240],[0,1949,251,89],[1569,1292,263,87],[1686,1940,258,88],[1524,1691,160,160],[1686,1691,160,160],[1120,1026,447,397],[975,0,1024,1024],[1846,1292,160,160],[1846,1454,160,160],[1848,1616,160,160],[1848,1778,160,160],[1362,1853,160,160],[1524,1853,160,160]]}
+		{name:"index_atlas_1", frames: [[336,185,282,5],[686,0,247,71],[681,73,167,91],[336,198,167,5],[0,0,341,52],[343,0,341,52],[0,54,341,52],[0,162,236,55],[336,192,257,4],[0,260,588,2],[471,54,208,75],[0,108,275,52],[471,131,195,52],[343,54,126,126],[766,171,94,94],[850,73,96,96],[238,162,96,96],[668,166,96,96]]},
+		{name:"index_atlas_2", frames: [[0,0,973,1413],[0,1415,1118,176],[1120,1425,361,264],[0,1593,1118,176],[1569,1026,361,264],[0,1771,1118,176],[1120,1691,361,264],[0,1949,681,77],[1811,1292,160,160],[1569,1292,240,240],[1208,1957,251,89],[683,1949,263,87],[948,1957,258,88],[1811,1454,160,160],[1483,1534,160,160],[1120,1026,447,397],[975,0,1024,1024],[1483,1696,160,160],[1645,1534,160,160],[1645,1696,160,160],[1807,1616,160,160],[1483,1858,160,160],[1645,1858,160,160]]}
 ];
 
 
@@ -43,7 +43,7 @@ lib.ssMetadata = [
 
 
 (lib.CachedBmp_14 = function() {
-	this.initialize(ss["index_atlas_2"]);
+	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
@@ -51,41 +51,41 @@ lib.ssMetadata = [
 
 (lib.CachedBmp_13 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(1);
+	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_12 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(2);
+	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_11 = function() {
-	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(2);
+	this.initialize(ss["index_atlas_1"]);
+	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_10 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(3);
+	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_9 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(4);
+	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_8 = function() {
-	this.initialize(ss["index_atlas_2"]);
+	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
@@ -93,147 +93,161 @@ lib.ssMetadata = [
 
 (lib.CachedBmp_7 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(6);
+	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_6 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(7);
+	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_5 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(3);
+	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_4 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(8);
+	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_3 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(9);
+	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_2 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(4);
+	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_1 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(5);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.бизнес = function() {
-	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(10);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib._2728 = function() {
-	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(11);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Bitmap1 = function() {
-	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(12);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Bitmap4 = function() {
-	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(6);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Bitmap4_1 = function() {
-	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(13);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Bitmap5 = function() {
-	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(7);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Bitmap5_1 = function() {
-	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(14);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Bitmap6 = function() {
-	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.color11 = function() {
+(lib.CachedBmp_20 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(15);
+	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.color2 = function() {
+(lib.CachedBmp_19 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
 
 
 
+(lib.бизнес = function() {
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(8);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib._2728 = function() {
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(9);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Bitmap1 = function() {
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(10);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Bitmap4 = function() {
+	this.initialize(ss["index_atlas_1"]);
+	this.gotoAndStop(10);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Bitmap4_1 = function() {
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(11);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Bitmap5 = function() {
+	this.initialize(ss["index_atlas_1"]);
+	this.gotoAndStop(11);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Bitmap5_1 = function() {
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(12);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Bitmap6 = function() {
+	this.initialize(ss["index_atlas_1"]);
+	this.gotoAndStop(12);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.color11 = function() {
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(13);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.color2 = function() {
+	this.initialize(ss["index_atlas_1"]);
+	this.gotoAndStop(13);
+}).prototype = p = new cjs.Sprite();
+
+
+
 (lib.color3 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(16);
+	this.gotoAndStop(14);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Koron = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(17);
+	this.gotoAndStop(15);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.nazad3 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(18);
+	this.gotoAndStop(16);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.premium = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(19);
+	this.gotoAndStop(17);
 }).prototype = p = new cjs.Sprite();
 
 
@@ -258,63 +272,63 @@ p.nominalBounds = new cjs.Rectangle(0,0,1637,2310);
 
 (lib.s_1 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(10);
+	this.gotoAndStop(14);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.s_19 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(20);
+	this.gotoAndStop(18);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.s_20 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(21);
+	this.gotoAndStop(19);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.s_24 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(22);
+	this.gotoAndStop(20);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.s_31 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(11);
+	this.gotoAndStop(15);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.s_4 = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(12);
+	this.gotoAndStop(16);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.s_9 = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(23);
+	this.gotoAndStop(21);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.standart = function() {
 	this.initialize(ss["index_atlas_2"]);
-	this.gotoAndStop(24);
+	this.gotoAndStop(22);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.zv = function() {
 	this.initialize(ss["index_atlas_1"]);
-	this.gotoAndStop(13);
+	this.gotoAndStop(17);
 }).prototype = p = new cjs.Sprite();
 // helper functions:
 
@@ -688,13 +702,13 @@ if (reversed == null) { reversed = false; }
 	this.instance.setTransform(-0.05,54.15,0.7555,0.7555);
 
 	this.instance_1 = new lib.CachedBmp_14();
-	this.instance_1.setTransform(-0.75,0,0.7555,0.7555);
+	this.instance_1.setTransform(10.65,0,0.7555,0.7555);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
 
 	this._renderFirstFrame();
 
-}).prototype = getMCSymbolPrototype(lib.Svet_Event_text, new cjs.Rectangle(-0.7,0,213.7,58), null);
+}).prototype = getMCSymbolPrototype(lib.Svet_Event_text, new cjs.Rectangle(0,0,213,58), null);
 
 
 (lib.Dmitry_text = function(mode,startPosition,loop,reversed) {
@@ -710,7 +724,7 @@ if (reversed == null) { reversed = false; }
 
 	// Layer_1
 	this.instance = new lib.CachedBmp_13();
-	this.instance.setTransform(0.7,0);
+	this.instance.setTransform(-4.45,0);
 
 	this.instance_1 = new lib.CachedBmp_12();
 	this.instance_1.setTransform(-2.5,44.7);
@@ -719,7 +733,7 @@ if (reversed == null) { reversed = false; }
 
 	this._renderFirstFrame();
 
-}).prototype = getMCSymbolPrototype(lib.Dmitry_text, new cjs.Rectangle(-2.5,0,167,49.7), null);
+}).prototype = getMCSymbolPrototype(lib.Dmitry_text, new cjs.Rectangle(-4.4,0,168.9,91), null);
 
 
 (lib.Price3 = function(mode,startPosition,loop,reversed) {
@@ -931,6 +945,30 @@ if (reversed == null) { reversed = false; }
 	this._renderFirstFrame();
 
 }).prototype = getMCSymbolPrototype(lib.Color2, new cjs.Rectangle(10.5,7,100.8,102.1), null);
+
+
+(lib.Avtor = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.CachedBmp_20();
+
+	this.instance_1 = new lib.CachedBmp_19();
+	this.instance_1.setTransform(42.5,72.7);
+
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = getMCSymbolPrototype(lib.Avtor, new cjs.Rectangle(0,0,681,77), null);
 
 
 (lib.Crystal_mini = function(mode,startPosition,loop,reversed) {
@@ -2518,7 +2556,6 @@ if (reversed == null) { reversed = false; }
 		    }
 		    this.Dmitry_text.removeAllEventListeners("click");
 		    this.Dmitry_text.addEventListener("click", function() {
-		        // Укажите нужную ссылку вместо google.com
 		        window.open("https://google.com", "_self");
 		    });
 		}
@@ -2562,6 +2599,7 @@ if (reversed == null) { reversed = false; }
 		    btn.removeAllEventListeners("click");
 		    btn.addEventListener("click", function() {
 		        unlockMobileAudio();
+		        hideAvtorMenu();
 		        stopStartPageBounce();
 		        self.parent.gotoAndStop(targetFrameIndex);
 		    });
@@ -2572,57 +2610,179 @@ if (reversed == null) { reversed = false; }
 		setupPackageButton(this.myButton3, 3);
 		
 		// ==========================================
-		// 4. ЖИВОЕ ПОДПРЫГИВАНИЕ НА КАЖДОМ КАДРЕ (РАБОТАЕТ НА ANDROID, IPHONE И ПК)
+		// 4. КНОПКА AVTOR И ОКНО С ССЫЛКАМИ (TELEGRAM И MAX)
+		// ==========================================
+		function hideAvtorMenu() {
+		    var modal = document.getElementById("avtor_links_modal");
+		    if (modal) modal.style.display = "none";
+		}
+		
+		function showAvtorMenu() {
+		    var container = document.getElementById("animation_container") || document.body;
+		    var modal = document.getElementById("avtor_links_modal");
+		
+		    if (!modal) {
+		        modal = document.createElement("div");
+		        modal.id = "avtor_links_modal";
+		        modal.style.position = "absolute";
+		        modal.style.left = "0";
+		        modal.style.top = "0";
+		        modal.style.width = "100%";
+		        modal.style.height = "100%";
+		        modal.style.backgroundColor = "rgba(0, 0, 0, 0.72)";
+		        modal.style.display = "flex";
+		        modal.style.alignItems = "center";
+		        modal.style.justifyContent = "center";
+		        modal.style.zIndex = "100";
+		        modal.style.pointerEvents = "auto";
+		
+		        var card = document.createElement("div");
+		        card.style.width = "76%";
+		        card.style.maxWidth = "780px";
+		        card.style.backgroundColor = "#141418";
+		        card.style.border = "3px solid #ff8c00";
+		        card.style.borderRadius = "36px";
+		        card.style.padding = "55px 45px";
+		        card.style.boxSizing = "border-box";
+		        card.style.textAlign = "center";
+		        card.style.boxShadow = "0 20px 60px rgba(0,0,0,0.85)";
+		        card.style.fontFamily = "Arial, sans-serif";
+		
+		        var title = document.createElement("div");
+		        title.innerText = "Каналы автора проекта";
+		        title.style.color = "#ffffff";
+		        title.style.fontSize = "44px";
+		        title.style.fontWeight = "bold";
+		        title.style.marginBottom = "42px";
+		        card.appendChild(title);
+		
+		        function createChannelLink(text, url, bgGradient) {
+		            var a = document.createElement("a");
+		            a.href = url;
+		            a.target = "_blank";
+		            a.rel = "noopener noreferrer";
+		            a.innerText = text;
+		            a.style.display = "block";
+		            a.style.width = "100%";
+		            a.style.padding = "32px 20px";
+		            a.style.marginBottom = "28px";
+		            a.style.borderRadius = "24px";
+		            a.style.background = bgGradient;
+		            a.style.color = "#ffffff";
+		            a.style.fontSize = "40px";
+		            a.style.fontWeight = "bold";
+		            a.style.textDecoration = "none";
+		            a.style.boxSizing = "border-box";
+		            return a;
+		        }
+		
+		        card.appendChild(createChannelLink(
+		            "Telegram: 3D Lighting & Timecode",
+		            "https://t.me/Olgalight3d_show",
+		            "linear-gradient(135deg, #2AABEE, #229ED9)"
+		        ));
+		
+		        card.appendChild(createChannelLink(
+		            "MAX: 3D Свет & Таймкод",
+		            "https://max.ru/channel_Olgalight3d_show",
+		            "linear-gradient(135deg, #ff7a00, #ff4500)"
+		        ));
+		
+		        var closeBtn = document.createElement("div");
+		        closeBtn.innerText = "Закрыть";
+		        closeBtn.style.marginTop = "16px";
+		        closeBtn.style.padding = "22px";
+		        closeBtn.style.color = "#bbbbbb";
+		        closeBtn.style.fontSize = "36px";
+		        closeBtn.style.cursor = "pointer";
+		        closeBtn.onclick = function() { hideAvtorMenu(); };
+		        card.appendChild(closeBtn);
+		
+		        modal.appendChild(card);
+		
+		        modal.addEventListener("click", function(e) {
+		            if (e.target === modal) hideAvtorMenu();
+		        });
+		
+		        container.appendChild(modal);
+		    }
+		
+		    modal.style.display = "flex";
+		}
+		
+		if (this.avtor) {
+		    this.avtor.cursor = "pointer";
+		    if (this.avtor.originY === undefined) {
+		        this.avtor.originY = this.avtor.y;
+		        this.avtor.originScaleX = this.avtor.scaleX;
+		        this.avtor.originScaleY = this.avtor.scaleY;
+		    }
+		    if (!this.avtor.hitArea) {
+		        var hAvtor = new createjs.Shape();
+		        var bAvtor = this.avtor.nominalBounds || this.avtor.getBounds();
+		        if (bAvtor && bAvtor.width > 0 && bAvtor.height > 0) {
+		            hAvtor.graphics.beginFill("#000").drawRect(bAvtor.x - 15, bAvtor.y - 15, bAvtor.width + 30, bAvtor.height + 30);
+		        } else {
+		            hAvtor.graphics.beginFill("#000").drawRect(-125, -75, 250, 150);
+		        }
+		        this.avtor.hitArea = hAvtor;
+		    }
+		    this.avtor.removeAllEventListeners("click");
+		    this.avtor.addEventListener("click", function() {
+		        showAvtorMenu();
+		    });
+		}
+		
+		// ==========================================
+		// 5. МЯГКОЕ ПОДПРЫГИВАНИЕ (УМЕНЬШЕННАЯ АМПЛИТУДА)
 		// ==========================================
 		var animStartTime = Date.now();
 		
 		function animateButtonsOnTick() {
-		    // Если мы уже ушли со стартовой страницы — останавливаем анимацию
 		    if (!self.stage || self.parent.currentFrame !== 0) {
 		        stopStartPageBounce();
 		        return;
 		    }
 		
-		    var t = (Date.now() - animStartTime) / 1000; // время в секундах
+		    var t = (Date.now() - animStartTime) / 1000;
 		
-		    // Плавное подпрыгивание для foto_video и Svet_Event (высота 12 пикселей)
+		    // Мягкое подпрыгивание для foto_video и Svet_Event (высота 7 пикселей)
 		    if (self.foto_video) {
-		        var wave1 = Math.sin(t * 3.2);
-		        self.foto_video.y = self.foto_video.originY - Math.max(0, wave1) * 12;
+		        var wave1 = Math.sin(t * 3.0);
+		        self.foto_video.y = self.foto_video.originY - Math.max(0, wave1) * 7;
 		    }
 		    if (self.Svet_Event) {
-		        var wave2 = Math.sin(t * 3.2 - 1.0);
-		        self.Svet_Event.y = self.Svet_Event.originY - Math.max(0, wave2) * 12;
+		        var wave2 = Math.sin(t * 3.0 - 1.0);
+		        self.Svet_Event.y = self.Svet_Event.originY - Math.max(0, wave2) * 7;
 		    }
 		
-		    // Энергичное подпрыгивание волной для карточек myButton1, myButton2, myButton3 (высота 16 пикселей + пульсация)
-		    var cards = [self.myButton1, self.myButton2, self.myButton3];
+		    // Аккуратное подпрыгивание волной для карточек myButton1, myButton2, myButton3 и кнопки avtor (высота 9 пикселей)
+		    var cards = [self.myButton1, self.myButton2, self.myButton3, self.avtor];
 		    for (var i = 0; i < cards.length; i++) {
 		        var card = cards[i];
 		        if (card) {
-		            var phase = t * 3.5 - (i * 0.85);
-		            var jump = Math.max(0, Math.sin(phase)); // только вверх (подпрыгивание)
-		            card.y = card.originY - (jump * 16);
-		            card.scaleX = card.originScaleX * (1 + jump * 0.03);
-		            card.scaleY = card.originScaleY * (1 + jump * 0.03);
+		            var phase = t * 3.2 - (i * 0.75);
+		            var jump = Math.max(0, Math.sin(phase));
+		            card.y = card.originY - (jump * 9);
+		            card.scaleX = card.originScaleX * (1 + jump * 0.015);
+		            card.scaleY = card.originScaleY * (1 + jump * 0.015);
 		        }
 		    }
 		}
 		
 		function stopStartPageBounce() {
 		    createjs.Ticker.removeEventListener("tick", animateButtonsOnTick);
-		    var allObjs = [self.foto_video, self.Svet_Event, self.myButton1, self.myButton2, self.myButton3];
+		    var allObjs = [self.foto_video, self.Svet_Event, self.myButton1, self.myButton2, self.myButton3, self.avtor];
 		    for (var i = 0; i < allObjs.length; i++) {
 		        var obj = allObjs[i];
 		        if (obj) {
 		            if (obj.originY !== undefined) obj.y = obj.originY;
 		            if (obj.originScaleX !== undefined) obj.scaleX = obj.originScaleX;
-		            if (obj.originScaleY !== undefined) obj.scaleY = obj.originScaleY;
-		        }
-		    }
+		if (obj.originScaleY !== undefined) obj.scaleY = obj.originScaleY;
 		}
-		
-		// Запускаем анимацию (предварительно очистив старый слушатель, если вернулись по кнопке "Назад")
+		}
+		}
+		// Запускаем анимацию
 		createjs.Ticker.removeEventListener("tick", animateButtonsOnTick);
 		createjs.Ticker.addEventListener("tick", animateButtonsOnTick);
 	}
@@ -2630,13 +2790,20 @@ if (reversed == null) { reversed = false; }
 	// actions tween:
 	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(1));
 
+	// Avtor
+	this.avtor = new lib.Avtor();
+	this.avtor.name = "avtor";
+	this.avtor.setTransform(533.2,1750.5,1,1,0,0,0,340.2,38.7);
+
+	this.timeline.addTween(cjs.Tween.get(this.avtor).wait(1));
+
 	// Svet_Event
 	this.Svet_Event = new lib.Svet_Event_text();
 	this.Svet_Event.name = "Svet_Event";
 	this.Svet_Event.setTransform(790.75,227.45,1.2249,1.3237,0,0,0,106.7,29.4);
 	var Svet_EventFilter_1 = new cjs.ColorFilter(0.5,0.5,0.5,1,127.5,127.5,0,0);
 	this.Svet_Event.filters = [Svet_EventFilter_1];
-	this.Svet_Event.cache(-3,-2,218,62);
+	this.Svet_Event.cache(-2,-2,217,62);
 
 	this.timeline.addTween(cjs.Tween.get(this.Svet_Event).wait(1));
 	this.timeline.addTween(cjs.Tween.get(Svet_EventFilter_1).wait(1));
@@ -2654,7 +2821,7 @@ if (reversed == null) { reversed = false; }
 	this.Dmitry_text.setTransform(780.15,165.9,1,1,0,0,0,81.2,24.9);
 	var Dmitry_textFilter_2 = new cjs.ColorFilter(0.5,0.5,0.5,1,127.5,127.5,0,0);
 	this.Dmitry_text.filters = [Dmitry_textFilter_2];
-	this.Dmitry_text.cache(-4,-2,171,54);
+	this.Dmitry_text.cache(-6,-2,173,95);
 
 	this.timeline.addTween(cjs.Tween.get(this.Dmitry_text).wait(1));
 	this.timeline.addTween(cjs.Tween.get(Dmitry_textFilter_2).wait(1));
@@ -2662,7 +2829,7 @@ if (reversed == null) { reversed = false; }
 	// Crystal_mini
 	this.myButton1 = new lib.Crystal_mini();
 	this.myButton1.name = "myButton1";
-	this.myButton1.setTransform(208.8,1672.55,1,1,0,0,0,149.3,53.5);
+	this.myButton1.setTransform(208.8,1652.2,1,1,0,0,0,149.3,53.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.myButton1).wait(1));
 	this.myButton1.addEventListener("tick", AdobeAn.handleFilterCache);
@@ -2670,14 +2837,14 @@ if (reversed == null) { reversed = false; }
 	// Crystal_medium
 	this.myButton2 = new lib.Crystal_medium();
 	this.myButton2.name = "myButton2";
-	this.myButton2.setTransform(522.45,1672.55,1,1,0,0,0,149.3,53.5);
+	this.myButton2.setTransform(522.45,1652.2,1,1,0,0,0,149.3,53.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.myButton2).wait(1));
 
 	// Crystal_pro
 	this.myButton3 = new lib.Crystal_pro();
 	this.myButton3.name = "myButton3";
-	this.myButton3.setTransform(836.3,1672.55,1,1,0,0,0,149.3,53.5);
+	this.myButton3.setTransform(836.3,1652.2,1,1,0,0,0,149.3,53.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.myButton3).wait(1));
 
